@@ -11,12 +11,12 @@ const contentGroups = [
 ];
 
 const workflows = [
-  { number: '01', title: 'Discover', description: 'Search public information for the question your application needs to answer.' },
-  { number: '02', title: 'Focus', description: 'Choose focused content retrieval and supported metadata filters to narrow the relevant material. Controls vary by route.' },
-  { number: '03', title: 'Consume', description: 'Use structured results, source links, and available text in your application. Explore related Articles and Stories when you need more context.' },
-  { number: '04', title: 'Keep current', description: 'Poll latest feeds to refresh a company, sector, or topic view. Use trending feeds when observed attention matters to your workflow.' },
+  { number: '01', title: 'Start with the job', description: 'Retrieve source material for a user’s question, a monitoring feature, or a scheduled workflow.' },
+  { number: '02', title: 'Focus the search', description: 'Use semantic retrieval and supported content and metadata filters to express what matters. Controls vary by route.' },
+  { number: '03', title: 'Put results to work', description: 'Consume structured records with source links, publication metadata, and available text. Explore related Articles and Stories when you need more context.' },
+  { number: '04', title: 'Keep your app informed', description: 'Poll focused feeds as new material becomes available. Refresh a company, sector, or topic view; use trending when observed attention matters.' },
 ];
-const beansMetaDescription = 'Beans is a search and data discovery engine for applications that need current public information. Find source material, narrow your scope, and consume structured results.';
+const beansMetaDescription = 'Your app called. It needs search. Beans brings search and data discovery into your application with supported filters, structured results, REST, and MCP.';
 const beansCapabilities = [
   'General search for public information alongside focused content retrieval',
   'Semantic retrieval and supported content-type and metadata filters; controls vary by route',
@@ -40,7 +40,7 @@ const beansSchema = {
 ---
 
 <BaseLayout
-  title="Beans — Search and Data Discovery | Project Cafecito"
+  title="Beans | Your app called. It needs search. | Project Cafecito"
   description={beansMetaDescription}
   image="https://cafecito.tech/images/beans-banner.png"
   keywords="Beans Search API, search and data discovery, current public information, semantic search, application search, news API, JSON REST API, MCP"
@@ -53,13 +53,13 @@ const beansSchema = {
       <div class="container beans-hero-grid">
         <div class="beans-hero-copy">
           <p class="eyebrow">Beans — Search and Data Discovery <span class="beans-status">Live</span></p>
-          <h1>Current information. Built into your app.</h1>
-          <p class="beans-lede">Beans is a search and data discovery engine for applications that need current public information. Search broadly, narrow your scope with supported content and metadata filters, and consume structured results through one API.</p>
+          <h1>Your app called. It needs search.</h1>
+          <p class="beans-lede">Search and data discovery built around what your application needs to do.</p>
           <div class="beans-actions">
             <a class="btn btn-primary beans-primary" href="https://developer.cafecito.tech/api/beans">Try a search <span aria-hidden="true">→</span></a>
             <a class="beans-text-link" href="https://developer.cafecito.tech/products/beans">Explore the API <span aria-hidden="true">→</span></a>
           </div>
-          <p class="beans-hero-note">Search and data discovery for applications · REST and MCP</p>
+          <p class="beans-hero-note">Find current public information, narrow your scope with supported filters, and bring structured results into your app’s next step.</p>
         </div>
         <div class="beans-hero-visual" role="img" aria-label="Illustration of the kinds of public information searchable with Beans">
           <div class="beans-visual-top"><span class="beans-visual-dot"></span> Public information for your app <span class="beans-visual-mcp">API / MCP</span></div>
@@ -78,8 +78,8 @@ const beansSchema = {
 
     <section class="beans-section beans-intro" aria-labelledby="beans-intro-heading">
       <div class="container beans-intro-grid">
-        <div><p class="eyebrow">Why Beans</p><h2 id="beans-intro-heading">Built for applications where relevance matters.</h2></div>
-        <p>Reduce the work between finding information and using it inside your application. Discover source material, focus on the subjects your users track, and work with structured results and source context. Build a cited research assistant, refresh a monitoring view, or add external context to an existing workflow.</p>
+        <div><p class="eyebrow">Why Beans</p><h2 id="beans-intro-heading">Start with what your app needs to do.</h2></div>
+        <p>Answer a user’s question, refresh a monitoring view, or add external context to a workflow. Beans Search API helps applications discover current public information, focus retrieval with supported filters, and consume structured results through REST or MCP.</p>
       </div>
     </section>
 
@@ -95,7 +95,7 @@ const beansSchema = {
 
     <section class="beans-section" id="how-beans-works" aria-labelledby="beans-workflow-heading">
       <div class="container">
-        <div class="beans-section-heading"><div><p class="eyebrow">From discovery to execution</p><h2 id="beans-workflow-heading">Discover. Focus. Consume. Keep current.</h2></div><p>Search for a specific task, then use focused feeds for ongoing discovery.</p></div>
+        <div class="beans-section-heading"><div><p class="eyebrow">From discovery to execution</p><h2 id="beans-workflow-heading">Search that fits your app’s next step.</h2></div><p>Search for a specific task, then use focused feeds for ongoing discovery.</p></div>
         <div class="beans-workflow-grid">
           {workflows.map((step) => <article class="beans-workflow-step"><span class="beans-step-number">{step.number}</span><h3>{step.title}</h3><p>{step.description}</p></article>)}
         </div>
@@ -142,7 +142,7 @@ const beansSchema = {
 
     <section class="beans-section beans-final-section" aria-labelledby="beans-final-heading">
       <div class="container"><div class="beans-final-panel">
-        <div><p class="eyebrow">Build with Beans</p><h2 id="beans-final-heading">Bring current information into your application.</h2><p>Start with a real retrieval task, inspect the results, and build the next step with Beans Search API.</p></div>
+        <div><p class="eyebrow">Build with Beans</p><h2 id="beans-final-heading">Give it Beans.</h2><p>Search and data discovery built around what your application needs to do. Start with a real task and explore the results.</p></div>
         <a class="btn btn-primary beans-primary" href="https://developer.cafecito.tech/api/beans">Try a search <span aria-hidden="true">→</span></a>
       </div></div>
     </section>

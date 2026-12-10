@@ -35,7 +35,7 @@ export const products = [
     statusLabel: 'Live',
     category: 'Search and Data Discovery',
     description:
-      'Search and data discovery for applications that need current public information. Find relevant source material, explore focused content feeds, and consume structured results through one API.',
+      'Your app called. It needs search. Search and data discovery built around what your application needs to do. Find current public information, narrow your scope with supported filters, and consume structured results.',
     audience: 'Developers building monitoring features, cited research assistants, SaaS workflows, scheduled services, and AI agents.',
     capabilities: ['General search and focused content retrieval', 'Semantic retrieval and route-supported metadata filters', 'Structured results with source links and available content', 'Latest feeds, trending, and related coverage context', 'REST and MCP access for applications and automation'],
     image: '/images/beans.png',

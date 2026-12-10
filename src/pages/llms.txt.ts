@@ -21,7 +21,9 @@ Cafecito uses a changing catalog of public-information and publicly available so
 ### Beans — Search and Data Discovery
 
 - Status: live, meaning publicly accessible; no guaranteed uptime or instantaneous delivery is promised.
-- Description: Search and data discovery engine for applications that need current public information during execution. Beans Search API combines general discovery, focused content retrieval, structured results, and ongoing feeds. Developers can build monitoring features, cited research assistants, SaaS workflows, scheduled services, and agents. The Beans News App is a news-focused use case.
+- Tagline: Your app called. It needs search.
+- Positioning: Search and data discovery built around what your application needs to do.
+- Description: Beans Search API helps applications discover current public information, focus retrieval with supported filters, and consume structured results through REST or MCP. Beans Search API combines general discovery, focused content retrieval, structured results, and ongoing feeds. Developers can build monitoring features, cited research assistants, SaaS workflows, scheduled services, and agents. The Beans News App is a news-focused use case.
 - Search: General search discovers public information for a query; focused retrieval and Article lookup serve separate needs. Search results and feed Articles use different models. Semantic similarity is fuzzy; a stricter threshold can omit useful material and is not a probability of correctness.
 - Focused content types (route-specific selectors, not complete datasets): news, blog, podcast, site, press_release, official_statement, earnings_report, financial_report, lawsuit, enforcement_action, contract, research_paper, whitepaper, and technical_documentation.
 - Filtering: Focused feeds support route-specific content and metadata controls, including sources, entities, regions, tags, and dates. General-search hints and feed filters do not have identical semantics or availability. Consult each route reference before combining controls.

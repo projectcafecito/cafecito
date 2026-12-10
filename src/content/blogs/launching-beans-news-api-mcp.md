@@ -1,6 +1,6 @@
 ---
 title: "Launching Beans"
-description: "Beans Search API brings current public information into applications through general discovery, focused retrieval, structured results, REST, and MCP."
+description: "Your app called. It needs search. Meet Beans: search and data discovery built around what your application needs to do."
 publishedAt: 2026-04-08
 type: announcement
 tags: ["beans", "api", "mcp", "news", "agents"]
@@ -8,7 +8,7 @@ tags: ["beans", "api", "mcp", "news", "agents"]
 
 Hey gang, I am back with some fresh shit. But first, it is my pleasure to introduce Project Cafecito's second product: Beans.
 
-Beans, like coffee beans, helps get things moving. It is our search and data discovery engine for applications that need current public information. Like everything these days, it comes with an MCP server for AI agents. It is currently in beta and therefore considers every bug a feature.
+Your app called. It needs search. Give it Beans: search and data discovery built around what your application needs to do. Like everything these days, it comes with an MCP server for AI agents. It is currently in beta and therefore considers every bug a feature.
 
 All Cafecito products are currently available as free tier. When paid services are introduced, applicable pricing, billing, renewal, cancellation, refund, tax, and additional contract terms will be presented before purchase.
 

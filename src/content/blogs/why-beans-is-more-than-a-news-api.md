@@ -1,13 +1,13 @@
 ---
 title: "Why Beans Is More Than a News API"
-description: "Beans is search and data discovery for applications: find public source material, focus retrieval, consume structured results, and keep current with feeds."
+description: "Your app called. It needs search. Beans offers search and data discovery built around what your application needs to do."
 publishedAt: 2026-10-09
 type: blog
 tags: ["beans", "api", "public-information", "data-quality", "trends"]
 heroImage: "/images/blogs/why-beans-is-more-than-a-news-api.png"
 ---
 
-# Current information. Built into your app.
+# Your app called. It needs search.
 
 ![A Beans marketer sorts public information into useful categories while a coffee bean quality inspector rejects the noise](/images/blogs/why-beans-is-more-than-a-news-api.png)
 
@@ -15,7 +15,7 @@ A headline can tell you what happened. It rarely tells you everything you need t
 
 A company announces a breakthrough. Fine. What did it file with the SEC? Is there a lawsuit? Did a bill proposal change the outlook? Is the conversation gaining traction beyond the publisher’s own website?
 
-Beans is a search and data discovery engine for applications that need current public information. It combines general discovery with focused retrieval across news, blogs, press releases, lawsuits, and other available source material. News is one entry point; the job is helping your application find and use the information it needs. Coverage varies by source and content type.
+Beans offers search and data discovery built around what your application needs to do. It combines general discovery with focused retrieval across news, blogs, press releases, lawsuits, and other available source material. News is one entry point; the job is helping your application find and use the information it needs. Coverage varies by source and content type.
 
 ## Discover, focus, consume, keep current
 
@@ -47,4 +47,4 @@ Beans looks at observed attention, including social engagement and related cover
 
 Trending is useful when your application needs observed attention. It is a different ranking objective from relevance, so start with search and supported filters when the task is finding material for a specific question. Related coverage, Stories, and mentions provide context rather than automatic fact verification.
 
-Beans is built for applications where relevance matters. Discover source material, focus the scope, and consume structured results inside your workflow. Start with a real task in the [Beans Search API documentation](https://developer.cafecito.tech/products/beans) and inspect what comes back.
+Your app called. It needs search. Give it Beans. Discover source material, focus the scope with supported filters, and consume structured results inside your workflow. Start with a real task in the [Beans Search API documentation](https://developer.cafecito.tech/products/beans) and inspect what comes back.

@@ -15,9 +15,11 @@ We use AI in products and workflows that help people explore information and aut
 ## Our Products
 
 ### 🫘 Beans — Search and Data Discovery
-Current information. Built into your app.
+Your app called. It needs search.
 
-Beans is a search and data discovery engine for applications that need current public information. Discover relevant source material, narrow your scope with supported filters, and consume structured results through the Beans Search API. Build monitoring features, cited research assistants, scheduled services, and agent workflows.
+Search and data discovery built around what your application needs to do.
+
+Beans Search API helps applications discover current public information, focus retrieval with supported filters, and consume structured results through REST or MCP. Build monitoring features, cited research assistants, scheduled services, and agent workflows.
 
 **Key Features:**
 - **📡 Discovery**: General search alongside focused news, blog, press-release, and legal-content retrieval. Coverage and availability vary.
