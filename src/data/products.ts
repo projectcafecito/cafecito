@@ -33,17 +33,17 @@ export const products = [
     name: 'Beans',
     status: 'live',
     statusLabel: 'Live',
-    category: 'News API',
+    category: 'Search and Data Discovery',
     description:
-      'A public-information discovery and search service with a browser-based News App, semantic search, practical filtering, clean JSON, and MCP support. Coverage and availability vary by source and record.',
-    audience: 'Developers, AI agents, and teams building RAG or media-monitoring workflows.',
-    capabilities: ['Natural-language article and document search', '14 documented filterable content types', 'Structured source, topic, entity, region, and date filters', 'Article, Story, Source, and mention context', 'Cursor-paginated JSON REST and MCP'],
+      'Search and data discovery for applications that need current public information. Find relevant source material, explore focused content feeds, and consume structured results through one API.',
+    audience: 'Developers building monitoring features, cited research assistants, SaaS workflows, scheduled services, and AI agents.',
+    capabilities: ['General search and focused content retrieval', 'Semantic retrieval and route-supported metadata filters', 'Structured results with source links and available content', 'Latest feeds, trending, and related coverage context', 'REST and MCP access for applications and automation'],
     image: '/images/beans.png',
     links: [
       { label: 'Beans product overview', href: '/beans/', type: 'overview' },
       {
-        label: 'Beans API and MCP documentation',
-        href: 'https://developer.cafecito.tech/howtos/beans-howto',
+        label: 'Beans Search API documentation',
+        href: 'https://developer.cafecito.tech/products/beans',
         type: 'documentation',
         external: true,
       },

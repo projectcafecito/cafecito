@@ -11,24 +11,24 @@ const contentGroups = [
 ];
 
 const workflows = [
-  { number: '01', title: 'Ask a question', description: 'Find relevant articles and documents with natural-language search, or look up a known URL or article ID.' },
-  { number: '02', title: 'Narrow the material', description: 'Select content types and combine supported source, topic, entity, region, language, and date filters.' },
-  { number: '03', title: 'Inspect the context', description: 'Read available article details, follow similar articles and Stories, and examine available source or mention context.' },
-  { number: '04', title: 'Build with it', description: 'Bring cursor-paginated JSON responses or MCP tools into an app, research workflow, or agent.' },
+  { number: '01', title: 'Discover', description: 'Search public information for the question your application needs to answer.' },
+  { number: '02', title: 'Focus', description: 'Choose focused content retrieval and supported metadata filters to narrow the relevant material. Controls vary by route.' },
+  { number: '03', title: 'Consume', description: 'Use structured results, source links, and available text in your application. Explore related Articles and Stories when you need more context.' },
+  { number: '04', title: 'Keep current', description: 'Poll latest feeds to refresh a company, sector, or topic view. Use trending feeds when observed attention matters to your workflow.' },
 ];
-const beansMetaDescription = 'Beans API searches available news, reports, legal records, official statements, research, and technical documents with semantic filters, JSON, and MCP.';
+const beansMetaDescription = 'Beans is a search and data discovery engine for applications that need current public information. Find source material, narrow your scope, and consume structured results.';
 const beansCapabilities = [
-  'Natural-language article and document search with adjustable similarity threshold and article UUID or URL lookup',
-  '14 documented request-filterable content types across news, blogs, podcasts, company reports, official statements, legal records, research, and technical material',
-  'Route-supported source and domain include or exclude filters plus author, category, region, entity, sentiment, language, tag, and publication-date filters',
-  'Latest articles, news-scoped feeds, recent top headlines, and attention-ranked trending records',
-  'Article details and body content when available, similar articles, Story membership, Source metadata, and external mentions',
-  'Cursor-paginated JSON REST responses and MCP tools for apps, RAG pipelines, and AI agents',
+  'General search for public information alongside focused content retrieval',
+  'Semantic retrieval and supported content-type and metadata filters; controls vary by route',
+  'Structured results with canonical source links, publication metadata, and available content',
+  'Latest feeds for ongoing discovery and trending feeds for observed attention',
+  'Article details, similar Articles, Stories, Source metadata, and available external mentions for coverage context',
+  'REST and MCP access for applications, research assistants, scheduled services, and agent workflows',
 ];
 const beansSchema = {
   "@type": "SoftwareApplication",
   "@id": "https://cafecito.tech/beans/#software",
-  name: "Beans",
+  name: "Beans — Search and Data Discovery",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Web",
   description: beansMetaDescription,
@@ -40,10 +40,10 @@ const beansSchema = {
 ---
 
 <BaseLayout
-  title="Beans | Public-Information Discovery API & MCP | Project Cafecito"
+  title="Beans — Search and Data Discovery | Project Cafecito"
   description={beansMetaDescription}
   image="https://cafecito.tech/images/beans-banner.png"
-  keywords="Beans API, public-information discovery API, semantic document search, news API, business reports, legal records, research papers, JSON REST API, MCP"
+  keywords="Beans Search API, search and data discovery, current public information, semantic search, application search, news API, JSON REST API, MCP"
   productCapabilities={beansCapabilities}
   jsonLd={beansSchema}
 >
@@ -52,17 +52,17 @@ const beansSchema = {
     <header class="beans-hero" id="what-is-beans">
       <div class="container beans-hero-grid">
         <div class="beans-hero-copy">
-          <p class="eyebrow">Project Cafecito / Beans <span class="beans-status">Live API + MCP</span></p>
-          <h1>Search public information beyond the headline.</h1>
-          <p class="beans-lede">Beans gives developers one discovery API for available news and source material. Search reporting alongside company documents, official statements, legal records, research, and technical content, then bring the results into apps and AI agents.</p>
+          <p class="eyebrow">Beans — Search and Data Discovery <span class="beans-status">Live</span></p>
+          <h1>Current information. Built into your app.</h1>
+          <p class="beans-lede">Beans is a search and data discovery engine for applications that need current public information. Search broadly, narrow your scope with supported content and metadata filters, and consume structured results through one API.</p>
           <div class="beans-actions">
-            <a class="btn btn-primary beans-primary" href="https://developer.cafecito.tech/products/beans">Explore the Beans API <span aria-hidden="true">→</span></a>
-            <a class="beans-text-link" href="#how-beans-works">See how it works <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-primary beans-primary" href="https://developer.cafecito.tech/api/beans">Try a search <span aria-hidden="true">→</span></a>
+            <a class="beans-text-link" href="https://developer.cafecito.tech/products/beans">Explore the API <span aria-hidden="true">→</span></a>
           </div>
-          <p class="beans-hero-note">JSON REST and MCP · Search and filter · Coverage varies by source and content type</p>
+          <p class="beans-hero-note">Search and data discovery for applications · REST and MCP</p>
         </div>
         <div class="beans-hero-visual" role="img" aria-label="Illustration of the kinds of public information searchable with Beans">
-          <div class="beans-visual-top"><span class="beans-visual-dot"></span> One search surface <span class="beans-visual-mcp">API / MCP</span></div>
+          <div class="beans-visual-top"><span class="beans-visual-dot"></span> Public information for your app <span class="beans-visual-mcp">API / MCP</span></div>
           <div class="beans-visual-query"><span>Find material about</span><strong>a developing topic</strong><span aria-hidden="true">↗</span></div>
           <div class="beans-visual-divider">Search across available material</div>
           <div class="beans-visual-results">
@@ -78,24 +78,24 @@ const beansSchema = {
 
     <section class="beans-section beans-intro" aria-labelledby="beans-intro-heading">
       <div class="container beans-intro-grid">
-        <div><p class="eyebrow">Why Beans</p><h2 id="beans-intro-heading">The story is often in the source material.</h2></div>
-        <p>A headline can point you toward a topic. Beans helps your product search available reporting and underlying public documents through the same documented interface, so users can keep exploring the material behind a question.</p>
+        <div><p class="eyebrow">Why Beans</p><h2 id="beans-intro-heading">Built for applications where relevance matters.</h2></div>
+        <p>Reduce the work between finding information and using it inside your application. Discover source material, focus on the subjects your users track, and work with structured results and source context. Build a cited research assistant, refresh a monitoring view, or add external context to an existing workflow.</p>
       </div>
     </section>
 
     <section class="beans-section beans-coverage" id="coverage" aria-labelledby="beans-coverage-heading">
       <div class="container">
-        <div class="beans-section-heading"><div><p class="eyebrow">Content breadth</p><h2 id="beans-coverage-heading">More than just news.</h2></div></div>
+        <div class="beans-section-heading"><div><p class="eyebrow">Focused content retrieval</p><h2 id="beans-coverage-heading">Find the material your workflow needs.</h2></div></div>
         <div class="beans-content-grid">
           {contentGroups.map((group) => <article class="shared-panel beans-content-card"><h3>{group.label}</h3><ul>{group.types.map((type) => <li><code>{type}</code></li>)}</ul></article>)}
         </div>
-        <p class="beans-caveat">These are supported request filters, not a promise of comprehensive coverage. Availability varies by type, source, and query.</p>
+        <p class="beans-caveat">From broad discovery to focused news, blog, press-release, and legal-content workflows. Content selectors and metadata filters vary by route; general-search hints and feed filters have different behavior. Coverage varies by type, source, and query.</p>
       </div>
     </section>
 
     <section class="beans-section" id="how-beans-works" aria-labelledby="beans-workflow-heading">
       <div class="container">
-        <div class="beans-section-heading"><div><p class="eyebrow">From question to context</p><h2 id="beans-workflow-heading">Find it. Narrow it. Follow it.</h2></div><p>Use the same API surface for a quick lookup or a repeatable research workflow.</p></div>
+        <div class="beans-section-heading"><div><p class="eyebrow">From discovery to execution</p><h2 id="beans-workflow-heading">Discover. Focus. Consume. Keep current.</h2></div><p>Search for a specific task, then use focused feeds for ongoing discovery.</p></div>
         <div class="beans-workflow-grid">
           {workflows.map((step) => <article class="beans-workflow-step"><span class="beans-step-number">{step.number}</span><h3>{step.title}</h3><p>{step.description}</p></article>)}
         </div>
@@ -106,8 +106,8 @@ const beansSchema = {
     <section class="beans-section beans-app-section" id="news-app" aria-labelledby="beans-app-heading">
       <div class="container beans-app-grid">
         <div class="beans-app-copy">
-          <p class="eyebrow">See Beans in the browser</p><h2 id="beans-app-heading">Try the News App.</h2>
-          <p>The live Beans News App is a browser example built on the platform. Search published news, explore topics, and open available story context. The public API supports a broader set of document types than this news-focused app displays.</p>
+          <p class="eyebrow">News discovery in practice</p><h2 id="beans-app-heading">Try the News App.</h2>
+          <p>News is one application of Beans. The Beans News App shows how a product can combine published news, topic views, and related coverage. Use the Search API to build your own information-dependent features beyond this news-focused experience.</p>
           <a class="btn btn-secondary" href="https://beans.cafecito.tech/">Open the News App <span aria-hidden="true">↗</span></a>
           <p class="beans-image-note">Mobile view of the Tech &amp; Innovation feed in the live Beans News App.</p>
         </div>
@@ -119,9 +119,9 @@ const beansSchema = {
       <div class="container">
         <div class="beans-section-heading"><div><p class="eyebrow">Built for your workflow</p><h2 id="beans-fit-heading">Put discovery where your users work.</h2></div></div>
         <div class="beans-fit-grid">
-          <article class="shared-panel"><h3>Research tools</h3><p>Let users search reporting and available source documents, then inspect related articles and Story coverage.</p></article>
-          <article class="shared-panel"><h3>Monitoring &amp; dashboards</h3><p>Combine supported content, source, entity, region, and date filters to build repeatable views of a topic.</p></article>
-          <article class="shared-panel"><h3>Agents &amp; RAG</h3><p>Retrieve structured records through JSON or MCP, with links back to available article and source context.</p></article>
+          <article class="shared-panel"><h3>Cited research assistants</h3><p>Retrieve current source material when a user asks a question. Preserve source links and publication dates so your app can show the evidence behind an answer.</p></article>
+          <article class="shared-panel"><h3>Monitoring features</h3><p>Keep your product informed about the companies, sectors, and topics it tracks. Use supported feed filters and poll latest results to refresh focused views.</p></article>
+          <article class="shared-panel"><h3>Applications &amp; automation</h3><p>Add public-information retrieval to a SaaS workflow, scheduled service, or agent. Call Beans through REST or MCP and consume structured results in the next step.</p></article>
         </div>
       </div>
     </section>
@@ -130,7 +130,10 @@ const beansSchema = {
       <div class="container beans-questions-grid">
         <div><p class="eyebrow">Good to know</p><h2 id="beans-questions-heading">What to expect from Beans</h2></div>
         <div class="beans-questions-list">
-          <details><summary>Is the News App the whole product?</summary><p>No. The News App is a news-focused browser experience. Beans' API and MCP are the developer product, with documented filters for 14 content types.</p></details>
+          <details><summary>Is the News App the whole product?</summary><p>Beans is a search and data discovery engine for applications. The News App is one news-focused browser experience; developers can use general search, focused content retrieval, and ongoing feeds through the API.</p></details>
+          <details><summary>How do search and feed filters differ?</summary><p>General search discovers public information for a query. Focused Article and news feeds offer route-specific content and metadata controls; news feeds are scoped to news. Check the API reference for each route before combining filters.</p></details>
+          <details><summary>Does current information mean instant indexing?</summary><p>Requests retrieve currently available information. Coverage and indexing timing vary by source; latest feeds require polling and do not promise immediate delivery of every publication.</p></details>
+          <details><summary>How should I use relevance and source context?</summary><p>Semantic retrieval and supported metadata filters help narrow scope. Similarity scores are not probabilities of correctness, and stricter matching can omit useful material. Stories, similar Articles, and mentions provide coverage context; verify claims against the sources.</p></details>
           <details><summary>Does every result include complete article text?</summary><p>No. Body content and related context are available only for some records. Check the underlying source and its reuse terms before relying on or republishing material.</p></details>
           <details><summary>Where do I start integrating?</summary><p>The <a href="https://developer.cafecito.tech/products/beans">Beans developer portal</a> covers the public API and MCP. Use its current reference for authentication, supported filters, and examples.</p></details>
         </div>
@@ -139,8 +142,8 @@ const beansSchema = {
 
     <section class="beans-section beans-final-section" aria-labelledby="beans-final-heading">
       <div class="container"><div class="beans-final-panel">
-        <div><p class="eyebrow">Build with Beans</p><h2 id="beans-final-heading">Start with a question. Find more of the material.</h2><p>Explore the documented API and connect public-information discovery to your product.</p></div>
-        <a class="btn btn-primary beans-primary" href="https://developer.cafecito.tech/products/beans">Explore the Beans API <span aria-hidden="true">→</span></a>
+        <div><p class="eyebrow">Build with Beans</p><h2 id="beans-final-heading">Bring current information into your application.</h2><p>Start with a real retrieval task, inspect the results, and build the next step with Beans Search API.</p></div>
+        <a class="btn btn-primary beans-primary" href="https://developer.cafecito.tech/api/beans">Try a search <span aria-hidden="true">→</span></a>
       </div></div>
     </section>
   </main>

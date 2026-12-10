@@ -10,7 +10,7 @@ So you want to build a news app.
 
 Excellent. You have chosen the noble path of displaying headlines, arguing with pagination, and discovering that “latest” and “trending” are two completely different ways for the internet to make you feel behind.
 
-This guide shows how to build the bones of a news app with the [Beans API](https://developer.cafecito.tech/products/beans). The examples use the public endpoint:
+Beans is a search and data discovery engine for applications that need current public information. This guide focuses on one use case: building the bones of a news app with the [Beans Search API](https://developer.cafecito.tech/products/beans). The examples use the public endpoint:
 
 ```text
 https://api.cafecito.tech/beans
@@ -29,7 +29,7 @@ A useful first version needs four things:
 
 Beans supplies the publication data, normalized taxonomy, source metadata, trend signals, article details, similar articles, mentions, and story coverage. Your app supplies the buttons, layout, loading states, and at least one person asking why the headline card is three pixels too tall.
 
-If you want to skip straight to the finished experience, open [Beans](https://beans.cafecito.tech/). It is a ready news-discovery product built on the same general ideas described here.
+If you want to skip straight to the finished experience, open the [Beans News App](https://beans.cafecito.tech/). It is a ready news-discovery product built on the same general ideas described here.
 
 ![Beans home screen showing Trending and Just In feeds](/images/beans-app-home.jpg)
 

@@ -13,7 +13,7 @@ Project Cafecito builds practical AI products and API-first workflows for indepe
 
 Project Cafecito creates practical AI products, APIs, and automation workflows for independent professionals and small businesses. Our products focus on the repetitive work that consumes time without creating much value, from gathering useful information to supporting market intelligence and operational workflows.
 
-Our current product line includes Beans, a news and blog aggregation API; Espresso, a market intelligence suite; and additional products in development for social automation and medical operations.
+Our current product line includes Beans, a search and data discovery engine for applications that need current public information; Espresso, a market intelligence suite; and additional products in development for social automation and medical operations.
 
 All Cafecito products are currently available as free tier. When paid services are introduced, applicable pricing, billing, renewal, cancellation, refund, tax, and additional contract terms will be presented before purchase.
 

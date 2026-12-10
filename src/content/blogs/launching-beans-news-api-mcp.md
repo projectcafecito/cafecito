@@ -1,6 +1,6 @@
 ---
 title: "Launching Beans"
-description: "News API & MCP for AI agents, search workflows, and trend dashboards using available public information."
+description: "Beans Search API brings current public information into applications through general discovery, focused retrieval, structured results, REST, and MCP."
 publishedAt: 2026-04-08
 type: announcement
 tags: ["beans", "api", "mcp", "news", "agents"]
@@ -8,7 +8,7 @@ tags: ["beans", "api", "mcp", "news", "agents"]
 
 Hey gang, I am back with some fresh shit. But first, it is my pleasure to introduce Project Cafecito's second product: Beans.
 
-Beans, like coffee beans, is our news and blogs API. Like everything these days, it comes with an MCP server for AI agents. It is currently in beta and therefore considers every bug a feature.
+Beans, like coffee beans, helps get things moving. It is our search and data discovery engine for applications that need current public information. Like everything these days, it comes with an MCP server for AI agents. It is currently in beta and therefore considers every bug a feature.
 
 All Cafecito products are currently available as free tier. When paid services are introduced, applicable pricing, billing, renewal, cancellation, refund, tax, and additional contract terms will be presented before purchase.
 
@@ -16,14 +16,14 @@ Create an API key and start sipping for free.
 
 ![Beans API & MCP banner](/images/beans-banner.png)
 
-Beans focuses on broad source coverage, precise search, useful metadata, and trend context for applications that need current public information.
+Beans helps applications discover source material, focus on relevant content, consume structured results, and keep current with ongoing feeds. News and blogs are useful starting points alongside press releases, legal material, and other public information.
 
 ## Features
 
 The stuff that actually matters:
 
-- Vector search: Plug straight into your RAG agent. You can adjust the relevance threshold; results can be incomplete or not relevant to every query.
-- Keyword search: Filter by people, products, places, companies, stock tickers, and categories.
+- Search and discovery: Find current source material for an application question, research assistant, or agent workflow. Semantic matching is fuzzy, and results can be incomplete or irrelevant.
+- Focused retrieval: Use supported content and metadata filters to narrow material. General-search hints and feed filters vary by route; check the API reference for the controls you need.
 - Enriched tags and sentiment analysis: Selected records can include automated categories, sentiments, and named entities. Treat these fields as context, not verified facts.
 - Story propagation mapping: See how different sources are publishing the same news. This one took some work and is still getting tuned.
 - Social media observations and trend context: Selected records may include available external observations. They do not establish accuracy, popularity, or completeness.
@@ -35,7 +35,9 @@ The stuff that actually matters:
 
 If you're building:
 
-- AI agents that need to explore available public information alongside canonical-source verification.
+- Monitoring features that refresh a company, sector, or topic view.
+- Research assistants that retrieve current source material and preserve citations.
+- Applications, scheduled services, and agents that call retrieval as part of a workflow.
 - A daily newsletter on a specific topic, person, place, or company.
 - Tools for tracking product launches from different tech startups and how to use them.
 - News trend intelligence dashboards.
@@ -56,7 +58,7 @@ I got tired of:
 - Vector DBs choking on burst loads.
 - Having zero idea what is trending globally.
 
-So we built Beans API & MCP. You can find trending stuff, latest stuff, and stuff from your grandma's closet. We have some old stuff. You can filter by your heart's desire. One API key and boom.
+So we built Beans Search API. Search for a specific task, use supported filters for focused retrieval, and poll latest feeds to keep a view current. REST and MCP let you call it from the application or workflow you already have.
 
 ## How We Built It
 

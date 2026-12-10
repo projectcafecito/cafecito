@@ -12,7 +12,7 @@ A company issues a recall this morning, posts a statement at lunch, and draws ne
 
 Retrieval-augmented generation fixes the evidence problem by retrieving relevant material at request time and placing it in the model's context. For current public information, that material cannot be one frozen document collection assembled during a heroic Tuesday six months ago. It needs news, press releases, official statements, reports, legal records, research, and the coverage that appeared after the original announcement.
 
-That is where the [Beans API](https://developer.cafecito.tech/products/beans) and [Beans MCP](https://developer.cafecito.tech/guides/mcp-ai-agents) fit: they provide the current publisher-material retrieval layer for a news-aware RAG system.
+Beans is a search and data discovery engine for applications that need current public information. The [Beans Search API](https://developer.cafecito.tech/products/beans) and [Beans MCP](https://developer.cafecito.tech/guides/mcp-ai-agents) can supply source material for a cited research assistant. This guide focuses on news-aware RAG, one use case within that broader application workflow.
 
 ## RAG gets more useful when time is allowed to pass
 

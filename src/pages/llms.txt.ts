@@ -18,16 +18,16 @@ Cafecito uses a changing catalog of public-information and publicly available so
 
 ## Live products
 
-### Beans
+### Beans — Search and Data Discovery
 
 - Status: live, meaning publicly accessible; no guaranteed uptime or instantaneous delivery is promised.
-- Description: Public-information discovery API and MCP for apps, research tools, monitoring, and AI agents. The Beans News App is a news-focused browser example, not the full API surface.
-- Search: Find available Articles and documents by natural-language relevance with an adjustable threshold, or look up known Article UUIDs or URLs.
-- Content types: 14 documented request filters: news, blog, podcast, site, press_release, official_statement, earnings_report, financial_report, lawsuit, enforcement_action, contract, research_paper, whitepaper, and technical_documentation.
-- Filtering: Combine route-supported Source or domain include/exclude filters with author, category, region, entity, sentiment, language, tag, and publication-date filters. Source and normalized-label catalog routes help discover accepted values.
-- Feeds: Request latest Articles, news-scoped feeds, recent top headlines, or attention-ranked trending records. Attention observations do not establish truth, complete popularity, or comprehensive coverage.
+- Description: Search and data discovery engine for applications that need current public information during execution. Beans Search API combines general discovery, focused content retrieval, structured results, and ongoing feeds. Developers can build monitoring features, cited research assistants, SaaS workflows, scheduled services, and agents. The Beans News App is a news-focused use case.
+- Search: General search discovers public information for a query; focused retrieval and Article lookup serve separate needs. Search results and feed Articles use different models. Semantic similarity is fuzzy; a stricter threshold can omit useful material and is not a probability of correctness.
+- Focused content types (route-specific selectors, not complete datasets): news, blog, podcast, site, press_release, official_statement, earnings_report, financial_report, lawsuit, enforcement_action, contract, research_paper, whitepaper, and technical_documentation.
+- Filtering: Focused feeds support route-specific content and metadata controls, including sources, entities, regions, tags, and dates. General-search hints and feed filters do not have identical semantics or availability. Consult each route reference before combining controls.
+- Feeds: Poll latest Articles or news-scoped feeds for ongoing discovery. News routes are scoped to news. Trending ranks observed attention, a different objective from relevance. Feeds do not imply push subscriptions, immediate indexing, or a freshness SLA.
 - Context: Inspect Article details and body content when available; follow similar Articles, Story membership and member Articles, Source metadata, or available external mentions. These are distinct kinds of context.
-- Integration: Use cursor-paginated JSON REST responses or MCP tools with an API key in applications, RAG pipelines, and agents.
+- Integration: Consume structured results through REST or MCP with an API key. Preserve canonical URLs, available text, and publication metadata. Use the current route reference for response models, supported controls, and pagination.
 - Limits: Coverage, update timing, labels, relationships, mentions, and body availability vary by source and record. Supported content types do not guarantee available results for every query. Available content does not grant reuse rights; verify material information with canonical sources.
 - Product page: https://cafecito.tech/beans/
 - News App: https://beans.cafecito.tech/

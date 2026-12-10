@@ -14,21 +14,21 @@ We use AI in products and workflows that help people explore information and aut
 
 ## Our Products
 
-### 🫘 Beans — News API
-Think of it as your content firehose with better manners.
+### 🫘 Beans — Search and Data Discovery
+Current information. Built into your app.
 
-Beans is our aggregation and search service for news and blogs. It supports semantic query search, practical filtering, and clean JSON output.
+Beans is a search and data discovery engine for applications that need current public information. Discover relevant source material, narrow your scope with supported filters, and consume structured results through the Beans Search API. Build monitoring features, cited research assistants, scheduled services, and agent workflows.
 
 **Key Features:**
-- **📡 Coverage**: Public-information discovery across a changing catalog of news and blog sources. Coverage and availability vary.
-- **🧠 Semantic Search**: Natural-language semantic search with an adjustable relevance threshold. Results may be incomplete or not relevant to every query.
-- **🔍 Intelligent Filtering**: Rich, multi-dimensional filtering by categories, named entities, geographic regions, content types, sources, and time ranges.
-- **📈 Trend Context**: Available attention observations and related-coverage context for selected records.
+- **📡 Discovery**: General search alongside focused news, blog, press-release, and legal-content retrieval. Coverage and availability vary.
+- **🧠 Relevance Controls**: Semantic retrieval and supported metadata filters help focus results. Similarity scores are not probabilities of correctness, and stricter matching can omit useful material.
+- **🔍 Focused Retrieval**: Route-supported content, source, entity, region, tag, and date filters. General-search hints and feed filters differ; consult the route reference.
+- **📈 Keep Current**: Poll latest feeds for ongoing discovery; use trending feeds when observed attention matters. Update timing varies by source.
 - **🏷️ Automated Enrichment**: Available entity, topic, and sentiment classifications for selected records.
 - **🔗 Story Propagation Mapping**: Related-coverage context when available.
-- **⚡ MCP-Friendly**: Designed for agent workflows, RAG systems, and intelligent automation.
+- **⚡ Application Access**: Structured results through REST and MCP for conventional applications, RAG systems, scheduled services, and agents.
 
-**Get Started**: [Beans API Documentation](https://developer.cafecito.tech/howtos/beans-howto)
+**Get Started**: [Beans Search API Documentation](https://developer.cafecito.tech/products/beans)
 
 ---
 

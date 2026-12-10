@@ -200,7 +200,7 @@ See you in the comments.
 
 ## Espresso vs Beans: When to Use Which
 
-[Beans API](https://developer.cafecito.tech/howtos/beans-howto) provides public-information discovery, broad source coverage, metadata, search, and available content. Use canonical source links to verify important details and assess whether your intended downstream use is permitted.
+[Beans Search API](https://developer.cafecito.tech/products/beans) provides search and data discovery for applications that need current public information, with focused content retrieval, supported metadata filters, structured results, and ongoing feeds. Use canonical source links to verify important details and assess whether your intended downstream use is permitted.
 
 Oh, by the way, we just added a new route for tracking content propagation across publishers and mentions on social media. It's good shit. [Check it out](https://developer.cafecito.tech/api/beans).
 
@@ -208,5 +208,5 @@ Espresso API is the structured, curated market-intelligence layer. It can combin
 
 In short:
 
-- Beans = broad public-information discovery and source coverage.
+- Beans = search, focused retrieval, and structured source material for your application.
 - Espresso = the refined shot you actually drink.
